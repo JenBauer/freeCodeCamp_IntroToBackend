@@ -1,0 +1,26 @@
+meta {
+  name: Delete Post
+  type: http
+  seq: 4
+}
+
+delete {
+  url: http://localhost:4000/api/v1/posts/delete/6920d8332e5f77baff10d507
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Test Post 2"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

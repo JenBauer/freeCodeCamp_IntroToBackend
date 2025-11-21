@@ -1,0 +1,28 @@
+meta {
+  name: Update Post
+  type: http
+  seq: 3
+}
+
+patch {
+  url: http://localhost:4000/api/v1/posts/update/6920d2b769d4a35923f80b66
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Test Post 2",
+    "description": "A brand new entry 2",
+    "age": "35"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
